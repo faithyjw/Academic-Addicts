@@ -49,7 +49,7 @@ Build an automated system to manage and streamline operations through sensors an
 ### Telegram Bot Commands & Output
 - /start – “Hello and Welcome to the Academic Addicts Telegram Bot! How may we help you today? :)”
 - /menu - *Sends the menu pic* + “Here’s our menu! 😋 We’re special for our delicious pizzas and homemade coffees 🍕☕ Feel free to call our waitresses, once you’re ready to order 💚”
-- /enquiries – *sends google form URL for feedbacks, suggestions, and questions*
+- /enquiries – *Sends google form URL for feedbacks, suggestions, and questions*
 
 #### Grove DHT11 Sensor
 - Purpose: to hydrate customers during warm weather
