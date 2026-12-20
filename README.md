@@ -1,5 +1,5 @@
 # Academic Addicts
-<p align="center"><img src="logo.png" width="500"></p>
+<p align="center"><img src="logo.png" width="350"></p>
 
 ## Overview
 
@@ -39,16 +39,16 @@
 -	MySQL database: shows value + date & time it was created
 
 ### Telegram Bot Commands & Output
-/start – “Hello and Welcome to the Academic Addicts Telegram Bot! How may we help you today? :)”
-/menu - Sends the menu pic + “Here’s our menu! 😋 We’re special for our delicious pizzas and homemade coffees 🍕☕ Feel free to call our waitresses, once you’re ready to order 💚”
+/start – “Hello and Welcome to the Academic Addicts Telegram Bot! How may we help you today? :)” <br>
+/menu - Sends the menu pic + “Here’s our menu! 😋 We’re special for our delicious pizzas and homemade coffees 🍕☕ Feel free to call our waitresses, once you’re ready to order 💚” <br>
 /enquiries – sends google form URL for feedbacks, suggestions, and questions
 
 #### Grove DHT11 Sensor
 -	If Grove DHT11 Sensor sensed temperature >30°C, it will send a question, “Temperature has been detected for more than 30°C…Would you like a cup of water to hydrate yourself?”
 -	Users are presented with 3 options along with its respective outputs:
-  1. Yes please :> → “One cup of water coming right away! :)”
-  2. No thanks! :) → No message
-  3. Later please :D → 1 hr delay before sending the question again
+    1. Yes please :> → “One cup of water coming right away! :)”
+    2. No thanks! :) → No message
+    3. Later please :D → 1 hr delay before sending the question again
 -	Node-RED dashboard: display gauge charts of temperature and humidity values
 -	MySQL database: shows both values + date & time it was created
 
