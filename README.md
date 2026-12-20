@@ -2,8 +2,16 @@
 <p align="center"><img src="logo.png" width="350"></p>
 
 ## Overview
+Designed and developed a Smart Study Café prototype that automates daily operations, monitors environmental comfort and security, and sends real-time data to a database and dashboard for tracking.
+-	Duration: Nov 2022
+-	Role: IoT Developer
+-	Skills: C++, JavaScript
+-	Software: Node-RED, MySQL, Telegram, DIY Layout Creator
+-	Hardware: Raspberry Pi 3, Grove DHT11 Sensor, Grove LCD RGB Backlight, Grove Light Sensor, Grove Sound Sensor, Grove Piezo Buzzer, Grove Ultrasonic Ranger, Grove Red LED, Passive Infrared Sensor (HC-SR501), Micro Servo Motor SG90
+-	Demonstration: [video](https://youtu.be/C6JXTqokK4c)
 
 ## Project Scope
+Build an automated system to manage and streamline operations through sensors and actuators, send out interactive notifications via Telegram Bot, log real time data to MySQL database, and display live data visualizations in the Node-RED dashboard.
 
 ## Project Functionalities
 ### Grove LCD RGB Backlight
@@ -39,11 +47,12 @@
 -	MySQL database: shows value + date & time it was created
 
 ### Telegram Bot Commands & Output
-/start – “Hello and Welcome to the Academic Addicts Telegram Bot! How may we help you today? :)” <br>
-/menu - Sends the menu pic + “Here’s our menu! 😋 We’re special for our delicious pizzas and homemade coffees 🍕☕ Feel free to call our waitresses, once you’re ready to order 💚” <br>
-/enquiries – sends google form URL for feedbacks, suggestions, and questions
+- /start – “Hello and Welcome to the Academic Addicts Telegram Bot! How may we help you today? :)”
+- /menu - Sends the menu pic + “Here’s our menu! 😋 We’re special for our delicious pizzas and homemade coffees 🍕☕ Feel free to call our waitresses, once you’re ready to order 💚”
+- /enquiries – sends google form URL for feedbacks, suggestions, and questions
 
 #### Grove DHT11 Sensor
+- Purpose: to hydrate customers during warm weather
 -	If Grove DHT11 Sensor sensed temperature >30°C, it will send a question, “Temperature has been detected for more than 30°C…Would you like a cup of water to hydrate yourself?”
 -	Users are presented with 3 options along with its respective outputs:
     1. Yes please :> → “One cup of water coming right away! :)”
